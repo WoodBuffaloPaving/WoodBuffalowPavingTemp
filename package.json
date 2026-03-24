@@ -1,0 +1,13 @@
+{
+  "name": "woodbuffalowpavingtemp",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "check": "wrangler types"
+  },
+  "devDependencies": {
+    "wrangler": "^4.38.0"
+  }
+}

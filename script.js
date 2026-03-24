@@ -5,6 +5,27 @@ function ensureFormFieldNames() {
   }
 }
 
+function setupHeroCta() {
+  const cta = document.querySelector("#comp-jtp9xrsq");
+  const contactAnchor = document.querySelector("#homecontact");
+
+  if (!cta || !contactAnchor) {
+    return;
+  }
+
+  const goToContact = () => {
+    contactAnchor.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+
+  cta.addEventListener("click", goToContact);
+  cta.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      goToContact();
+    }
+  });
+}
+
 function getFormStatus(form) {
   return form.querySelector(".form-status, #comp-kvgvkbgy, #comp-kvgvk9de");
 }
@@ -62,3 +83,4 @@ document.addEventListener("submit", (event) => {
 }, true);
 
 ensureFormFieldNames();
+setupHeroCta();

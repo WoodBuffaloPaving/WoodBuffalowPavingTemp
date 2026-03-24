@@ -9,3 +9,8 @@ woodbuffalowpavingtemp/fade.gif
 woodbuffalowpavingtemp/hts-cache/
 woodbuffalowpavingtemp/hts-log.txt
 woodbuffalowpavingtemp/index.html
+.dev.vars
+node_modules/
+package-lock.json
+.playwright-cli/
+.playwright-eval.js
