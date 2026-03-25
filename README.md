@@ -11,8 +11,20 @@ Static Worker deployment for the Wood Buffalo Paving site with Resend-backed for
 ## Project structure
 
 - `src/worker.js`: Worker entrypoint.
-- `index.html`, `script.js`, `assets/`, `woodbuffalowpavingtemp/`: static assets served by the Worker.
-- `functions/`: legacy Pages Functions source retained for reference during the migration.
+- `src/resend.js`: shared Resend mail helper used by the Worker routes.
+- `index.html`, `styles.css`, `script.js`, `assets/`: static assets served by the Worker.
+
+## Agent routing
+
+This repo uses the shared agent system under `C:\Users\lance\.agents`.
+
+Boot order:
+
+1. `C:\Users\lance\.agents\domains-index.yaml`
+2. matching guide in `C:\Users\lance\.agents\domains\`
+3. selected workflow in `C:\Users\lance\.agents\skills\`
+
+Reusable skills and domains should be maintained in `.agents`, not copied into this repo.
 
 ## Required environment variables
 

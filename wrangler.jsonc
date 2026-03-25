@@ -1,15 +1,9 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "woodbuffalowpavingtemp",
+  "name": "woodbuffalopavingtemp",
   "account_id": "b7986693565efcfb5a6ef69e4dcc7088",
   "main": "src/worker.js",
   "compatibility_date": "2026-03-24",
-  "routes": [
-    {
-      "pattern": "www.woodbuffalopaving.com/*",
-      "zone_name": "woodbuffalopaving.com"
-    }
-  ],
   "vars": {
     "RESEND_FROM_EMAIL": "Marketing@woodbuffalopaving.com",
     "RESEND_TO_EMAIL": "jholloway@wbpaving.ca"

@@ -1,4 +1,4 @@
-import { sendResendEmail } from "../functions/_shared/resend.js";
+import { sendResendEmail } from "./resend.js";
 
 function json(data, init = {}) {
   const headers = new Headers(init.headers);
@@ -127,6 +127,12 @@ export default {
     }
 
     if (env.ASSETS) {
+      if (request.method === "GET" && (url.pathname === "/" || url.pathname === "/index.html")) {
+        const assetUrl = new URL(request.url);
+        assetUrl.pathname = "/index.html";
+        return env.ASSETS.fetch(new Request(assetUrl, request));
+      }
+
       return env.ASSETS.fetch(request);
     }
 
